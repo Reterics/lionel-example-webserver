@@ -15,7 +15,7 @@
   "license": "GPL",
   "dependencies": {
     "lionel-app": "1.2.20",
-    "body-parser": "latest",
-    "serve-favicon": "latest"
+    "body-parser": "^1.20.9",
+    "serve-favicon": "^2.5.1"
   }
 }
